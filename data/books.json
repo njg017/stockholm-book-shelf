@@ -832070,5 +832070,82 @@
     "reservable": true,
     "availability_checked_at": "2026-11-28T13:07:28.189339+00:00",
     "openlibrary_work_id": "/works/OL45678811W"
+  },
+  {
+    "title_id": "9260854",
+    "title": "Anita Ekberg",
+    "shelves": [],
+    "author": "Ann-Kristin Wallengren",
+    "isbn": "9781399532174",
+    "isbns": [
+      "9781399532174",
+      "1399532170"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "234 sidor",
+    "genres": [
+      "Ej skönlitteratur"
+    ],
+    "subjects": [
+      "1900-talet",
+      "1945-",
+      "20th century",
+      "Actors",
+      "Anita Ekberg  1931-2015",
+      "Film",
+      "Förenta staterna",
+      "Image of women",
+      "Italien",
+      "Italy",
+      "Kvinnliga skådespelare",
+      "Kvinnobilden",
+      "Skådespelare",
+      "Svenskor",
+      "Sverige",
+      "Sweden",
+      "Swedish women",
+      "United States"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-11-30T13:30:49.123796+00:00",
+    "openlibrary_work_id": "/works/OL44546418W",
+    "first_published_year": 2025
   }
 ]
