@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:14:08.158818+00:00",
+  "generated_at": "2026-11-30T19:17:49.476528+00:00",
   "dry_run": false,
   "priority_languages": [
     "Engelska",
@@ -15,7 +15,7 @@
     "queue_length": 49
   },
   "coverage": {
-    "generated_at": "2026-11-30T18:14:08.158797+00:00",
+    "generated_at": "2026-11-30T19:17:49.476500+00:00",
     "discovered": 1005,
     "imported": 1005,
     "pending": 0,
