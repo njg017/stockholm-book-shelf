@@ -832600,5 +832600,68 @@
     "reservation_count": 0,
     "reservable": true,
     "availability_checked_at": "2026-11-30T15:17:35.860868+00:00"
+  },
+  {
+    "title_id": "9086381",
+    "title": "Diogo Jota",
+    "shelves": [],
+    "author": "José Manuel Delgado",
+    "isbn": "9781916811850",
+    "isbns": [
+      "9781916811850",
+      "191681185X"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": "Portugisiska",
+    "translators": [
+      "Phil Dickinson",
+      "Rob Hunt"
+    ],
+    "page_count": "282 sidor, 8 onumrerade planschsidor",
+    "genres": [
+      "Biografier över en individ"
+    ],
+    "subjects": [
+      "Fotbollsspelare",
+      "Portugal",
+      "Diogo Jota  1996-2025"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Biografier",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-01T09:50:24.315451+00:00"
   }
 ]
