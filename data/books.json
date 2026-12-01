@@ -832719,5 +832719,184 @@
     "reservation_count": 0,
     "reservable": true,
     "availability_checked_at": "2026-12-01T12:23:00.411530+00:00"
+  },
+  {
+    "title_id": "8972340",
+    "title": "Salt",
+    "shelves": [],
+    "author": "Mark Kurlansky",
+    "isbn": "9781639738625",
+    "isbns": [
+      "9781639738625",
+      "1639738622"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "398 sidor",
+    "genres": [
+      "Facklitteratur"
+    ],
+    "subjects": [
+      "Salthandel - historia",
+      "Salt - historia"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 1,
+    "reservable": true,
+    "availability_checked_at": "2026-12-01T15:22:35.243953+00:00"
+  },
+  {
+    "title_id": "9237915",
+    "title": "Vegan Asian street food",
+    "shelves": [],
+    "author": "Yang Liu",
+    "isbn": "9781761451768",
+    "isbns": [
+      "9781761451768",
+      "1761451766"
+    ],
+    "description": "\"From the creators of Vegan Chinese Food, Yang and Kathi of littlericenoodle present a vibrant exploration of vegan Asian street food that goes beyond the familiar bowl of steaming noodles. This enticing cookbook offers recipes from various regions across China, as well as other Southeast and East Asian countries that have captivated the authors during their travels. With dishes ranging from Thai iced tea and Vietnamese bánh mì to Indonesian nasi goreng and Japanese okonomiyaki, each recipe reflects the rich culinary traditions of Asia.Whether you're a dedicated vegan or simply a lover of flavourful street food, this book provides a treasure trove of delightful recipes. Featuring everything from scallion pancakes and satay skewers to fresh summer rolls and hearty rice dishes, Yang and Kathi guide you in creating these beloved street foods from scratch or transforming traditional favourites using vegan ingredients. Embrace the simplicity, versatility, and bold flavours of vegan Asian street food and embark on a culinary journey that celebrates innovation and cultural exchange\"--Publisher's description.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "221 sidor",
+    "genres": [
+      "Kokböcker",
+      "Cookbooks"
+    ],
+    "subjects": [
+      "Vegankost",
+      "Gatumat",
+      "Asiatisk matlagning",
+      "Cooking, Asian",
+      "Vegan cooking - Asia",
+      "Street food - Asia"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-01T15:22:37.007306+00:00"
+  },
+  {
+    "title_id": "9338154",
+    "title": "Masks",
+    "shelves": [],
+    "author": "Fumiko Enchi",
+    "isbn": "9781529983784",
+    "isbns": [
+      "9781529983784",
+      "1529983789"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "176 sidor",
+    "genres": [
+      "Skönlitteratur"
+    ],
+    "subjects": [],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-01T15:22:38.766474+00:00"
   }
 ]
