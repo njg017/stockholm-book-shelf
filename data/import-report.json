@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:50:27.102421+00:00",
+  "generated_at": "2026-12-01T12:23:03.352109+00:00",
   "dry_run": false,
   "requested_batch": 1000,
   "thumbnail_size": "large",
@@ -10,9 +10,9 @@
   "remaining_failed": 0,
   "remaining_pending": 0,
   "coverage": {
-    "generated_at": "2026-12-01T09:50:27.102402+00:00",
-    "discovered": 6140,
-    "imported": 5951,
+    "generated_at": "2026-12-01T12:23:03.352081+00:00",
+    "discovered": 6141,
+    "imported": 5952,
     "pending": 0,
     "failed": 0,
     "skipped": 0,
