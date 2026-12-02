@@ -832898,5 +832898,70 @@
     "reservation_count": 0,
     "reservable": true,
     "availability_checked_at": "2026-12-01T15:22:38.766474+00:00"
+  },
+  {
+    "title_id": "9060416",
+    "title": "Daemons of the shadow realm 11",
+    "shelves": [],
+    "author": "Hiromu Arakawa",
+    "isbn": "9798899100307",
+    "isbns": [
+      "9798899100307"
+    ],
+    "description": null,
+    "original_title": "Yomi no tsugai",
+    "original_language": "Japanska",
+    "translators": [
+      "Amanda Haley"
+    ],
+    "page_count": "164 sidor",
+    "genres": [
+      "Skönlitteratur",
+      "Tecknade serier",
+      "Manga"
+    ],
+    "subjects": [
+      "Krig",
+      "Demoner",
+      "Övernaturligt",
+      "Magi",
+      "Fantasivärldar"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018042",
+        "branch": "Tranströmerbiblioteket",
+        "slug": "transtromerbiblioteket",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-02T15:31:41.163955+00:00"
   }
 ]
