@@ -832963,5 +832963,69 @@
     "reservation_count": 0,
     "reservable": true,
     "availability_checked_at": "2026-12-02T15:31:41.163955+00:00"
+  },
+  {
+    "title_id": "9221855",
+    "title": "Crow hill: don't be shy!!",
+    "shelves": [],
+    "author": "Aki Yukura",
+    "isbn": "9798898630768",
+    "isbns": [
+      "9798898630768"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": [
+      "Jacqueline Fung"
+    ],
+    "page_count": "386 sidor",
+    "genres": [
+      "Manga",
+      "Skönlitteratur"
+    ],
+    "subjects": [
+      "Queer",
+      "Homosexuella män",
+      "Gäng",
+      "Kärlek",
+      "Revir"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018024",
+        "branch": "Lava, Kulturhuset",
+        "slug": "lava",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-02T20:01:53.303795+00:00"
   }
 ]
