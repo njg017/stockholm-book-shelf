@@ -833027,5 +833027,130 @@
     "reservation_count": 0,
     "reservable": true,
     "availability_checked_at": "2026-12-02T20:01:53.303795+00:00"
+  },
+  {
+    "title_id": "9063167",
+    "title": "Big math",
+    "shelves": [],
+    "author": "Steven Strogatz",
+    "isbn": "9781399819992",
+    "isbns": [
+      "9781399819992",
+      "1399819992"
+    ],
+    "description": "BIG MATH is the secret of modern life decoded - en exploration of how BIG TECH has turned into BIG MONEY by award-winning mathematicians and professors Steven Strogatz and Alex Townsend.[Bokinfo]",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "288 sidor",
+    "genres": [
+      "Populärvetenskapliga verk"
+    ],
+    "subjects": [
+      "Matematik - sociala aspekter"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 3,
+    "reservable": true,
+    "availability_checked_at": "2026-12-03T11:29:39.060461+00:00"
+  },
+  {
+    "title_id": "9225970",
+    "title": "Short stories in Ukrainian for beginners",
+    "shelves": [],
+    "author": "Olly Richards",
+    "isbn": "9781399823524",
+    "isbns": [
+      "9781399823524",
+      "1399823523"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "273 sidor",
+    "genres": [
+      "Facklitteratur",
+      "Läseböcker"
+    ],
+    "subjects": [
+      "Läsförståelse",
+      "Noveller",
+      "Språkinlärning",
+      "Textförståelse",
+      "Ukrainska som främmandespråk",
+      "Ukrainska språket"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-03T11:29:40.853741+00:00",
+    "cover_url": "https://covers.openlibrary.org/b/id/15274899-L.jpg",
+    "openlibrary_work_id": "/works/OL46232077W",
+    "first_published_year": 2026
   }
 ]
