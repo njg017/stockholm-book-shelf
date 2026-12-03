@@ -833348,5 +833348,184 @@
     "availability_checked_at": "2026-12-03T14:22:45.845205+00:00",
     "openlibrary_work_id": "/works/OL45987688W",
     "openlibrary_rating_count": 0
+  },
+  {
+    "title_id": "8344727",
+    "title": "Death note 8, Target",
+    "shelves": [
+      "available-now"
+    ],
+    "author": "Tsugumi Ōba",
+    "isbn": "9781421506296",
+    "isbns": [
+      "9781421506296",
+      "1421506297"
+    ],
+    "description": "\"This book reads from right to left\"--Cover p. [4].\r\n\r\nTranslated from the Japanese.",
+    "original_title": null,
+    "original_language": "Japanska",
+    "translators": [
+      "Tetsuichiro Miyaki"
+    ],
+    "page_count": "169 sidor",
+    "genres": [
+      "Skönlitteratur",
+      "Manga"
+    ],
+    "subjects": [
+      "Bandes dessinées",
+      "Brottslighet",
+      "Cartoons",
+      "Cartoons and comics",
+      "Comic books, strips",
+      "Comics",
+      "Comics & Graphic Novels",
+      "Comics & Graphic Novels / Graphic Novels / Manga",
+      "Comics & graphic novels, manga, crime & mystery",
+      "Comics & graphic novels, manga, fantasy",
+      "Crime",
+      "Criminals",
+      "Death",
+      "Death (Personification)",
+      "Det övernaturliga",
+      "Detectives",
+      "Döden",
+      "Fantasy",
+      "Fantasy comic books, strips",
+      "Fantasy graphic novels",
+      "Fiction",
+      "Gods",
+      "Good and evil",
+      "Graphic Novels - Horror",
+      "Graphic Novels - Manga",
+      "Graphic Novels-Manga",
+      "Graphic novels",
+      "Gåtor",
+      "High school",
+      "Horror",
+      "Horror Fiction",
+      "Manga",
+      "Membres de groupes d'autodéfense",
+      "Mord",
+      "Mort",
+      "Mort (Personnification)",
+      "Mysterier",
+      "Mystery",
+      "New York Times bestseller",
+      "Notebooks",
+      "Police",
+      "Poliser",
+      "Politik",
+      "Students",
+      "Suspense",
+      "United States. Federal Bureau of Investigation",
+      "Vigilantes",
+      "Young Adult",
+      "antihero",
+      "detective",
+      "graphic novel",
+      "high school students",
+      "nyt:manga=2010-01-17",
+      "series:death_note"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018024",
+        "branch": "Lava, Kulturhuset",
+        "slug": "lava",
+        "loan_status": "AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 1,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": "Manga",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 1,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018047",
+        "branch": "Östberga bibliotek",
+        "slug": "ostberga-bibliotek",
+        "loan_status": "AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 1,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Manga",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 1,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018008",
+        "branch": "Bredängs bibliotek",
+        "slug": "bredangs-bibliotek",
+        "loan_status": "AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 1,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Ung",
+            "section": null,
+            "location": "Manga",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 1,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 3,
+    "total_copies": 3,
+    "available_branches": [
+      "Lava, Kulturhuset",
+      "Östberga bibliotek",
+      "Bredängs bibliotek"
+    ],
+    "availability_status": "available",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-03T17:11:10.087169+00:00",
+    "cover_url": "https://covers.openlibrary.org/b/id/10246033-L.jpg",
+    "openlibrary_work_id": "/works/OL8756324W",
+    "openlibrary_rating_average": 4.33,
+    "openlibrary_rating_count": 12,
+    "first_published_year": 2005
   }
 ]
