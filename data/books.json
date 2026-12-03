@@ -833152,5 +833152,201 @@
     "cover_url": "https://covers.openlibrary.org/b/id/15274899-L.jpg",
     "openlibrary_work_id": "/works/OL46232077W",
     "first_published_year": 2026
+  },
+  {
+    "title_id": "9066200",
+    "title": "Obliquity",
+    "shelves": [],
+    "author": "J. A. Kay",
+    "isbn": "9781805229872",
+    "isbns": [
+      "9781805229872",
+      "1805229877"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "224 sidor",
+    "genres": [
+      "Ej skönlitteratur"
+    ],
+    "subjects": [
+      "Mål (psykologi)",
+      "Framgång",
+      "Tillämpad psykologi",
+      "Handlingsteori",
+      "Beslutsfattande",
+      "Action theory",
+      "Decision making",
+      "Goal (Psychology)",
+      "Success"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 1,
+    "reservable": true,
+    "availability_checked_at": "2026-12-03T14:22:42.298650+00:00"
+  },
+  {
+    "title_id": "9229005",
+    "title": "Anti-fascist economics",
+    "shelves": [],
+    "author": "Isabella Weber",
+    "isbn": "9798217154432",
+    "isbns": [
+      "9798217154432"
+    ],
+    "description": "\"On the night of President Trump's second presidential victory, economist Isabella Weber tweeted: \"Can we now finally have a serious conversation about an anti-fascist economics?\" In her view, Democrats had missed the seriousness of the affordability crisis in the wake of pandemic-era inflation. By refusing to step in to protect their constituencies against corporate profiteering, they left room amidst the global crisis for the resurgence of the politics of resentment that Trump and the right reveled in. Her question, though, was a bold one with implications that reached far beyond one election. In a neoliberal world, we tell people at the same time: Democracy is the highest form of political organization. And: When it comes to the economy, to the material foundation of our life, the best the representatives of the people can do is to subordinate their constituencies to the corporate pursuit of profits. This basic contradiction between the rule of the people and the rule of the market makes neoliberal democracy vulnerable to the threat of fascism, she argues. Economists have too often acted as prophets of market subordination and ended up waxing the slippery slope to fascism. Isabella Weber knows that if we are serious about saving democracy and preventing the further rise of fascists, we need an economics that serves democracy and centers people's needs and dignity rather than seeing their fulfillment as a welcome side effect in the pursuit of other goals. In Anti-Fascist Economics, Weber proposes just such a way out. She envisions an economics that strives to make life on our planet livable for all, that confronts rather than conceals corporate power, and that charts the way towards international cooperation rather than getting stuck in the dichotomy of free trade and trade wars. To halt the further rise of fascism, we need a tangible alternative to the dystopian status quo, she insists, one that takes affordability seriously as a foundation of democracy. In this paradigm-shifting book, Weber recalls a history of mid-twentieth-century economists for whom \"never again\" was the North star and reinvents their thinking for our day\"-- Provided by publisher.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "371 pages",
+    "genres": [
+      "Facklitteratur"
+    ],
+    "subjects": [
+      "Affordability",
+      "Antifascism",
+      "Demokrati",
+      "Economics",
+      "Ekonomisk politik",
+      "Fascism",
+      "Nationalekonomi"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 23,
+    "reservable": true,
+    "availability_checked_at": "2026-12-03T14:22:44.093498+00:00",
+    "cover_url": "https://covers.openlibrary.org/b/id/15288085-L.jpg",
+    "openlibrary_work_id": "/works/OL45929499W",
+    "first_published_year": 2026
+  },
+  {
+    "title_id": "9229006",
+    "title": "The ambition penalty",
+    "shelves": [],
+    "author": "Stefanie O'Connell",
+    "isbn": "9780349448220",
+    "isbns": [
+      "9780349448220",
+      "0349448221"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "viii, 309 sidor",
+    "genres": [
+      "Facklitteratur"
+    ],
+    "subjects": [
+      "Arbetslivsorientering",
+      "Framgångsrikt företagande",
+      "Kvinnoförtryck",
+      "Könsarbetsdelning",
+      "Könsdiskriminering på arbetsmarknaden"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-03T14:22:45.845205+00:00",
+    "openlibrary_work_id": "/works/OL45987688W",
+    "openlibrary_rating_count": 0
   }
 ]
