@@ -833641,5 +833641,322 @@
     "reservation_count": 0,
     "reservable": true,
     "availability_checked_at": "2026-12-07T12:10:18.467246+00:00"
+  },
+  {
+    "title_id": "9268081",
+    "title": "Stock picker",
+    "shelves": [],
+    "author": "Ian Cassel",
+    "isbn": "9781804094129",
+    "isbns": [
+      "9781804094129",
+      "1804094129"
+    ],
+    "description": "The ultimate guide to picking the winning stocks to build your portfolio and work towards achieving financial independence.[Bokinfo]",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "304 sidor",
+    "genres": [
+      "Facklitteratur"
+    ],
+    "subjects": [
+      "Investeringar",
+      "Portföljförvaltning",
+      "Aktier"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 2,
+    "reservable": true,
+    "availability_checked_at": "2026-12-07T15:16:26.594400+00:00"
+  },
+  {
+    "title_id": "9268998",
+    "title": "How to start an art collection",
+    "shelves": [],
+    "author": "Georgia Spray",
+    "isbn": "9781760764906",
+    "isbns": [
+      "9781760764906",
+      "1760764906"
+    ],
+    "description": "\"Everyone can build an art collection - no matter the budget, space or starting point. This is a new kind of art book for a new generation of collectors. From Partnership Editions founder Georgia Spray, this guide reframes art collecting as something open, personal and evolving\"--Publisher's description.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "271 sidor",
+    "genres": [
+      "Handböcker, manualer etc.",
+      "Handbooks and manuals."
+    ],
+    "subjects": [
+      "Konstsamlande",
+      "Inredning i konsten",
+      "Heminredning",
+      "Art in interior decoration",
+      "Collectibles in interior decoration",
+      "Art - Collectors and collecting",
+      "Art objects - Collectors and collecting"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-07T15:16:28.367851+00:00"
+  },
+  {
+    "title_id": "9268999",
+    "title": "How Russia won",
+    "shelves": [],
+    "author": "David Corn",
+    "isbn": "9780063486201",
+    "isbns": [
+      "9780063486201",
+      "0063486202"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "x, 451 sidor",
+    "genres": [
+      "Facklitteratur"
+    ],
+    "subjects": [
+      "Donald Trump  1946-",
+      "Förenta staterna",
+      "Internationella relationer",
+      "Politisk korruption",
+      "Politisk kultur",
+      "Ryssland",
+      "Vladimir Vladimirovič Putin  1952-"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-07T15:16:30.153378+00:00",
+    "cover_url": "https://covers.openlibrary.org/b/id/15264014-L.jpg",
+    "openlibrary_work_id": "/works/OL46092844W",
+    "openlibrary_rating_count": 0,
+    "first_published_year": 2026
+  },
+  {
+    "title_id": "9269002",
+    "title": "Tidal wave",
+    "shelves": [],
+    "author": "Adam Makos",
+    "isbn": "9780593725276",
+    "isbns": [
+      "9780593725276",
+      "0593725271"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "xv, 426 sidor, 16 onumrerade planschsidor",
+    "genres": [
+      "Biografier över flera individer"
+    ],
+    "subjects": [
+      "United States. - Air Force",
+      "Flygoperationer",
+      "Oljefält",
+      "Stridspiloter",
+      "Internationell politik",
+      "Allianser",
+      "Andra världskriget 1939-1945",
+      "Militärhistoria",
+      "Rumänien",
+      "Mikael  kung av Rumänien,  1921-",
+      "Catherine Caradja  1893-1993"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 1,
+    "reservable": true,
+    "availability_checked_at": "2026-12-07T15:16:31.909123+00:00"
+  },
+  {
+    "title_id": "9272695",
+    "title": "Face Off",
+    "shelves": [],
+    "author": "Chelsea Curto",
+    "isbn": "9781037402531",
+    "isbns": [
+      "9781037402531",
+      "1037402537"
+    ],
+    "description": "Face Off is a spicy dislike-to-lovers hockey romance with professional athletes, friends with benefits, he falls first and a guaranteed happily ever after from bestselling author, Chelsea Curto.[Bokinfo]",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "528 sidor",
+    "genres": [
+      "Skönlitteratur"
+    ],
+    "subjects": [],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-07T15:16:33.749185+00:00"
   }
 ]
