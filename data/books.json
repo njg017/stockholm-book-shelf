@@ -833527,5 +833527,61 @@
     "openlibrary_rating_average": 4.33,
     "openlibrary_rating_count": 12,
     "first_published_year": 2005
+  },
+  {
+    "title_id": "9016360",
+    "title": "Workload",
+    "shelves": [],
+    "author": "Martin Ander",
+    "isbn": "9789189944176",
+    "isbns": [
+      "9789189944176",
+      "9189944178"
+    ],
+    "description": "I snart tre decennier har Martin -Mander- Ander varit en av Sveriges mest produktiva illustratörer. Med rötterna i graffiti, punk och skateboardkultur rör sig Mander mellan konst, serier och kommersiell illustration utan att någonsin kompromissa med sitt uttryck. Workload är en explosion av färg och form. Maximalistisk, intensiv och knivskarp.[Bokinfo]",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "96 sidor",
+    "genres": [
+      "Facklitteratur"
+    ],
+    "subjects": [],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 1,
+    "reservable": true,
+    "availability_checked_at": "2026-12-07T08:53:35.976297+00:00"
   }
 ]

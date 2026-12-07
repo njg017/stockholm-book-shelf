@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:25:50.866692+00:00",
+  "generated_at": "2026-12-07T08:53:34.710215+00:00",
   "dry_run": false,
   "priority_languages": [
     "Engelska",
@@ -8,20 +8,20 @@
   "page_size": 500,
   "fetches": 10,
   "records_seen": 1012,
-  "titles_queued_for_import": 0,
-  "already_imported_titles_reconciled": 1012,
+  "titles_queued_for_import": 1,
+  "already_imported_titles_reconciled": 1011,
   "cursor": {
     "phases": {},
     "queue_length": 49
   },
   "coverage": {
-    "generated_at": "2026-12-07T06:25:50.866674+00:00",
+    "generated_at": "2026-12-07T08:53:34.710192+00:00",
     "discovered": 1012,
-    "imported": 1012,
-    "pending": 0,
+    "imported": 1011,
+    "pending": 1,
     "failed": 0,
     "skipped": 0,
-    "coverage_percent": 100.0
+    "coverage_percent": 99.9
   },
   "errors": []
 }
