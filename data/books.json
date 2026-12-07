@@ -833583,5 +833583,63 @@
     "reservation_count": 1,
     "reservable": true,
     "availability_checked_at": "2026-12-07T08:53:35.976297+00:00"
+  },
+  {
+    "title_id": "9273363",
+    "title": "Mahjong illustrated",
+    "shelves": [],
+    "author": "Joseph Brant",
+    "isbn": "9781838866556",
+    "isbns": [
+      "9781838866556",
+      "1838866558"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "160 sidor",
+    "genres": [
+      "Facklitteratur"
+    ],
+    "subjects": [
+      "Mah Jong"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-07T12:10:18.467246+00:00"
   }
 ]
