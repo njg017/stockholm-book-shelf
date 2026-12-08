@@ -833958,5 +833958,154 @@
     "reservation_count": 0,
     "reservable": true,
     "availability_checked_at": "2026-12-07T15:16:33.749185+00:00"
+  },
+  {
+    "title_id": "9259110",
+    "title": "Black butler 35",
+    "shelves": [
+      "available-now"
+    ],
+    "author": "Yana Toboso",
+    "isbn": "9798855439946",
+    "isbns": [
+      "9798855439946"
+    ],
+    "description": null,
+    "original_title": "Kuroshitsuji",
+    "original_language": "Japanska",
+    "translators": [
+      "Tomo Kimura"
+    ],
+    "page_count": "166 sidor",
+    "genres": [
+      "Skönlitteratur",
+      "Tecknade serier",
+      "Manga",
+      "Bildromaner",
+      "Unga vuxna",
+      "Ungdomsböcker"
+    ],
+    "subjects": [
+      "Aristokrati",
+      "Seriemördare",
+      "Tjänstefolk",
+      "Övernaturligt",
+      "Föräldralös",
+      "Hämnd",
+      "Mysterier",
+      "Gåtor",
+      "Brottslighet",
+      "Storbritannien - England"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018024",
+        "branch": "Lava, Kulturhuset",
+        "slug": "lava",
+        "loan_status": "AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 1,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": "Manga",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 1,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 1,
+    "total_copies": 1,
+    "available_branches": [
+      "Lava, Kulturhuset"
+    ],
+    "availability_status": "available",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-08T21:57:00.406939+00:00"
+  },
+  {
+    "title_id": "9259116",
+    "title": "Mistakenly saving the villain 4",
+    "shelves": [
+      "available-now"
+    ],
+    "author": "Fengyunie",
+    "isbn": "9798895613818",
+    "isbns": [
+      "9798895613818"
+    ],
+    "description": null,
+    "original_title": "lun jiu cuo fan pai de xia chang",
+    "original_language": "Kinesiska",
+    "translators": [
+      "Yuka"
+    ],
+    "page_count": "353 sidor",
+    "genres": [
+      "Romaner",
+      "Fantasy",
+      "Historiska skildringar",
+      "Kärleksskildringar"
+    ],
+    "subjects": [
+      "Läkarstuderande",
+      "Skurkar",
+      "Samkönade relationer",
+      "Hbtqi-personer",
+      "Queer",
+      "Kärlek mellan män",
+      "Homosexuella relationer"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018024",
+        "branch": "Lava, Kulturhuset",
+        "slug": "lava",
+        "loan_status": "AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 1,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": "Manga",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 1,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 1,
+    "total_copies": 1,
+    "available_branches": [
+      "Lava, Kulturhuset"
+    ],
+    "availability_status": "available",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-08T21:57:02.262183+00:00"
   }
 ]
