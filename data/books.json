@@ -834358,5 +834358,69 @@
     "reservation_count": 0,
     "reservable": true,
     "availability_checked_at": "2026-12-09T22:25:23.562293+00:00"
+  },
+  {
+    "title_id": "9277684",
+    "title": "Conversation",
+    "shelves": [],
+    "author": "Vanessa Van Edwards",
+    "isbn": "9798217434954",
+    "isbns": [
+      "9798217434954"
+    ],
+    "description": "\"Does the thought of small talk with strangers make you want to hide under the couch? Do you crave close friendships but find yourself overanalyzing every social interaction afterward? Do you want to be seen as confident, capable, and genuinely likable -- without feeling fake or forced? Are you tired of communication advice that makes you feel manipulative, rehearsed, or inauthentic? If you feel like you were never taught the unspoken rules for how to interact with others, look no further. In Conversation, popular behavior researcher and New York Times bestselling people skills author Vanessa Van Edwards delivers a practical, science-backed playbook for transforming how you show up in any situation. Grounded in decades of research and written in clear, engaging language, Conversation gives you a powerful framework for mastering small talk, building instant rapport, and being the most memorable person in the room (in a good way!). If you're ready to feel grounded instead of anxious, speak with authority without sounding rehearsed, and build relationships that elevate both your career and your personal life -- this book will show you how.\"--",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "299 sidor",
+    "genres": [
+      "Personlig utveckling",
+      "Self-help publications",
+      "Problems and exercises"
+    ],
+    "subjects": [
+      "Kommunikationssociologi",
+      "Mänskliga relationer",
+      "Samtal",
+      "Interpersonal communication",
+      "Interpersonal relations",
+      "Conversation"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 2,
+    "reservable": true,
+    "availability_checked_at": "2026-12-10T18:10:01.353588+00:00"
   }
 ]
