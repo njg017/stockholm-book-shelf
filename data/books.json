@@ -835789,5 +835789,1391 @@
     "reservation_count": 0,
     "reservable": true,
     "availability_checked_at": "2026-12-15T23:05:11.657508+00:00"
+  },
+  {
+    "title_id": "9228237",
+    "title": "Remember the bees",
+    "shelves": [],
+    "author": "Zineb Mekouar",
+    "isbn": "9781639552122",
+    "isbns": [
+      "9781639552122",
+      "163955212X"
+    ],
+    "description": null,
+    "original_title": "Souviens-toi des abeilles",
+    "original_language": "Franska",
+    "translators": [
+      "Maren BaudetLackner"
+    ],
+    "page_count": "xix, 163 sidor",
+    "genres": [
+      "Romaner"
+    ],
+    "subjects": [
+      "Bin",
+      "Biodling",
+      "Marocko"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:14.700902+00:00"
+  },
+  {
+    "title_id": "9233033",
+    "title": "Who hears the waters' call",
+    "shelves": [],
+    "author": "Sophia St. Germain",
+    "isbn": "9789199004013",
+    "isbns": [
+      "9789199004013",
+      "9199004011"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "576 sidor",
+    "genres": [
+      "Fantasy",
+      "Kärleksskildringar",
+      "Romaner"
+    ],
+    "subjects": [
+      "Vikingar"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 1,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:18.325884+00:00"
+  },
+  {
+    "title_id": "9264536",
+    "title": "Pokécology",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780008833541",
+    "isbns": [
+      "9780008833541",
+      "0008833540"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "207 pages",
+    "genres": [
+      "Faktaböcker"
+    ],
+    "subjects": [
+      "Ecology",
+      "Media Tie-In",
+      "Pocket Monsters",
+      "Pokemon",
+      "Pokémon",
+      "Spel",
+      "Video Game",
+      "Video Games"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018021",
+        "branch": "Kista bibliotek",
+        "slug": "kista-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018036",
+        "branch": "Stadsbiblioteket Spelbomskan",
+        "slug": "stadsbiblioteket-spelbomskan",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018042",
+        "branch": "Tranströmerbiblioteket",
+        "slug": "transtromerbiblioteket",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 3,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:20.093662+00:00",
+    "cover_url": "https://covers.openlibrary.org/b/id/15582663-L.jpg",
+    "openlibrary_work_id": "/works/OL46950393W",
+    "first_published_year": 2025,
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9264539",
+    "title": "Ancient Greece",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241797099",
+    "isbns": [
+      "9780241797099",
+      "0241797098"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "160 sidor",
+    "genres": [
+      "Faktaböcker"
+    ],
+    "subjects": [
+      "Antiken",
+      "Grekland"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018021",
+        "branch": "Kista bibliotek",
+        "slug": "kista-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018031",
+        "branch": "Skarpnäcks bibliotek",
+        "slug": "skarpnacks-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 2,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:21.847359+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9264541",
+    "title": "The official art and making of Five nights at Freddy's & Five nights at Freddy's 2",
+    "shelves": [],
+    "author": "Scott Cawthon",
+    "isbn": "9781339041179",
+    "isbns": [
+      "9781339041179",
+      "1339041170"
+    ],
+    "description": "The OFFICIAL behind-the-scenes book to the making of both Five Nights at Freddy's movies, featuring over 100 exclusive images!   A large, jacketed hardcover book perfect for home libraries and coffee tables! Readers will get an inside look at the filmmaking process for both films through animatronic designs and prototypes, behind-the-scenes photographs and interviews with production cesigner Marc Fisichella and Freddy Fazbear stunt performer Kevin Foster. With close looks at designs for costumes, rides, Freddy Fazbear's Pizzeria, and more, this deluxe guide is a must-have for any Freddy fan.  Exclusive interviews with the makers behind the FNAF animatronic magic",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "166 sidor",
+    "genres": [
+      "Faktaböcker"
+    ],
+    "subjects": [
+      "Film",
+      "Konst",
+      "Skräck",
+      "TV-spel"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018008",
+        "branch": "Bredängs bibliotek",
+        "slug": "bredangs-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018042",
+        "branch": "Tranströmerbiblioteket",
+        "slug": "transtromerbiblioteket",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Ung",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 2,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 1,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:23.632615+00:00",
+    "openlibrary_work_id": "/works/OL37864868W",
+    "first_published_year": 2024
+  },
+  {
+    "title_id": "9264543",
+    "title": "Christmas",
+    "shelves": [],
+    "author": "Fiona Macdonald",
+    "isbn": "9781835878552",
+    "isbns": [
+      "9781835878552",
+      "1835878555"
+    ],
+    "description": "\"The book takes a witty, sideways look at the season's myths, mysteries and merriment, uncovering the stories behind everything from midwinter rituals and the Twelve Days of Christmas to decorations, gift-giving and the meaning of Boxing Day. Blending lively storytelling with quirky snippets and seasonal sidebars, readers will discover how pagan evergreens became Christmas decorations, why 'Xmas' isn't a modern invention, and how different countries celebrate the darkest days of the year. With festive features throughout, from a simple Yule Log-style recipe and a glossary for curious minds, it's the perfect dip-in companion for anyone who likes their Christmas with a twist.\"--Provided by publisher.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "191 sidor",
+    "genres": [
+      "Faktaböcker"
+    ],
+    "subjects": [
+      "Julen",
+      "Historia"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018021",
+        "branch": "Kista bibliotek",
+        "slug": "kista-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018036",
+        "branch": "Stadsbiblioteket Spelbomskan",
+        "slug": "stadsbiblioteket-spelbomskan",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018023",
+        "branch": "Kungsholmens bibliotek Internationella biblioteket",
+        "slug": "kungsholmens-bibliotek-internationella-biblioteket",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018042",
+        "branch": "Tranströmerbiblioteket",
+        "slug": "transtromerbiblioteket",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 4,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:25.414694+00:00"
+  },
+  {
+    "title_id": "9264544",
+    "title": "Avatar - the last airbender",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241817353",
+    "isbns": [
+      "9780241817353",
+      "0241817358"
+    ],
+    "description": "Step into the extraordinary universe of Avatar: The Last Airbender with this stunning, official in-world visual dictionary. Packed with breathtaking artwork, datafiles, and informative text covering the characters, locations, fauna, and technology of this incredible world, this definitive guide invites fans to immerse themselves within the four nations - from the icy shores of the Southern Water Tribe to the towering walls of Ba Sing Se and the heart of the Fire Nation itself. Discover Toph's revolutionary earthbending tactics, uncover the history of the Hundred Year War, meet unforgettable hybrid animals including the mighty komodo-rhino and the adorable turtle-ducks, as well as the mysterious creatures that inhabit the Spirit World. Whether you're a lifelong fan or discovering the series for the first time, this is a must-have companion - a beautifully crafted tribute to one of the most beloved animated stories of all time.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "160 sidor",
+    "genres": [
+      "Faktaböcker"
+    ],
+    "subjects": [
+      "Film",
+      "Konst"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018008",
+        "branch": "Bredängs bibliotek",
+        "slug": "bredangs-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018036",
+        "branch": "Stadsbiblioteket Spelbomskan",
+        "slug": "stadsbiblioteket-spelbomskan",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018023",
+        "branch": "Kungsholmens bibliotek Internationella biblioteket",
+        "slug": "kungsholmens-bibliotek-internationella-biblioteket",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 3,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:27.327340+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9264545",
+    "title": "100 Things You Love to Draw",
+    "shelves": [],
+    "author": "John Hendrix",
+    "isbn": "9781419776168",
+    "isbns": [
+      "9781419776168",
+      "1419776169"
+    ],
+    "description": "A companion to Drawing Is Magic: Discovering Yourself in a Sketchbook, this playful and motivational sketchbook from New York Times bestselling author-artist John Hendrix will inspire creativity in artists of any age or experience level.Have you ever wanted to draw but fear of being \"bad\" kept you from even trying? Or you have no idea wher [Bokinfo]",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "159 sidor",
+    "genres": [
+      "Faktaböcker"
+    ],
+    "subjects": [
+      "Rita",
+      "Konst"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018025",
+        "branch": "Luma bibliotek",
+        "slug": "luma-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018031",
+        "branch": "Skarpnäcks bibliotek",
+        "slug": "skarpnacks-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018042",
+        "branch": "Tranströmerbiblioteket",
+        "slug": "transtromerbiblioteket",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 3,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:29.122870+00:00"
+  },
+  {
+    "title_id": "9264547",
+    "title": "The official Doctionary",
+    "shelves": [],
+    "author": "Justin Richards",
+    "isbn": "9781405984287",
+    "isbns": [
+      "9781405984287",
+      "1405984287"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "207 sidor",
+    "genres": [
+      "Faktaböcker"
+    ],
+    "subjects": [
+      "Film",
+      "Kultur",
+      "Subkulturer"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018021",
+        "branch": "Kista bibliotek",
+        "slug": "kista-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018042",
+        "branch": "Tranströmerbiblioteket",
+        "slug": "transtromerbiblioteket",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Ung",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 2,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:30.916447+00:00"
+  },
+  {
+    "title_id": "9264551",
+    "title": "That was genius",
+    "shelves": [],
+    "author": "Emily Dodd",
+    "isbn": "9780711294806",
+    "isbns": [
+      "9780711294806",
+      "0711294801"
+    ],
+    "description": "\"This technological treasury of hidden histories uncovers gadgets and gizmos from the ancient and recent past, creating a richly detailed gift-book perfect for budding historians looking for a fresh take on the non-fiction they know and love. See inside steam-powered robots from ancient Greece, learn the secrets of medieval alchemy, and marvel at an earthquake detector from ancient China. Incredible innovations from the ancient world, including razor-sharp obsidian tools, a mystical Viking compass, and Aboriginal Australian songlines. Enormous libraries that once housed knowledge now lost to time, such as those of Alexandria and Baghdad. Spotlight inventors whose wildest dreams went unrealized - ranging from the original Renaissance Man, Leonardo da Vinci, to computing pioneer Ada Lovelace.\"--Publisher.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "96 sidor",
+    "genres": [
+      "Faktaböcker"
+    ],
+    "subjects": [
+      "Uppfinningar",
+      "Historia"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018048",
+        "branch": "Östermalms bibliotek",
+        "slug": "ostermalms-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018021",
+        "branch": "Kista bibliotek",
+        "slug": "kista-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018016",
+        "branch": "Hornstulls bibliotek",
+        "slug": "hornstulls-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 3,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:32.696227+00:00"
+  },
+  {
+    "title_id": "9264555",
+    "title": "On board",
+    "shelves": [],
+    "author": "Tom Adams",
+    "isbn": "9781836004691",
+    "isbns": [
+      "9781836004691",
+      "1836004699"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "96 sidor",
+    "genres": [
+      "Faktaböcker"
+    ],
+    "subjects": [
+      "Båtar",
+      "Sjöfart",
+      "Fartyg",
+      "Kartor",
+      "Resor"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018045",
+        "branch": "Älvsjö bibliotek",
+        "slug": "alvsjo-bibliotek",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018036",
+        "branch": "Stadsbiblioteket Spelbomskan",
+        "slug": "stadsbiblioteket-spelbomskan",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      },
+      {
+        "branch_id": "CSE-7018023",
+        "branch": "Kungsholmens bibliotek Internationella biblioteket",
+        "slug": "kungsholmens-bibliotek-internationella-biblioteket",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Barn",
+            "section": null,
+            "location": "Faktaböcker",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 3,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:34.547130+00:00"
+  },
+  {
+    "title_id": "9265276",
+    "title": "Attention-seeking behavior",
+    "shelves": [],
+    "author": "Aea Varfis-van Warmelo",
+    "isbn": "9781644453902",
+    "isbns": [
+      "9781644453902",
+      "1644453908"
+    ],
+    "description": "A woman reflects on her relationships, compulsive lying, work, and experiences with therapy while questioning the nature of truth and deception. As she recounts her relationship with a man named Ben, conflicts with her boss, a body she discovers in a park, police interrogation techniques, and an earlier sexual assault case, she examines how language, performance, intimacy, and power shape people's understanding of one another. Throughout her account, the narrator's own reliability remains uncertain.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "184 sidor",
+    "genres": [
+      "Psykologiska skildringar",
+      "Romaner",
+      "Psychological fiction",
+      "Novels"
+    ],
+    "subjects": [
+      "Uppmärksamhet",
+      "Lögn",
+      "Villfarelser",
+      "Medvetandet",
+      "Mänskliga relationer",
+      "Bedrägeri",
+      "Sexuella övergrepp",
+      "Attention-seeking - Fiction",
+      "Truthfulness and falsehood - Fiction",
+      "Delusions - Fiction",
+      "Self-consciousness (Awareness) - Fiction",
+      "Interpersonal relations - Fiction",
+      "Deception - Fiction",
+      "Sexual assault - Fiction"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 1,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:36.255298+00:00"
+  },
+  {
+    "title_id": "9265277",
+    "title": "Doppelgänger",
+    "shelves": [],
+    "author": "Sam Riviere",
+    "isbn": "9781399639415",
+    "isbns": [
+      "9781399639415",
+      "1399639412"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "211 sidor",
+    "genres": [
+      "Humoristiska skildringar",
+      "Experimentell skönlitteratur",
+      "Satir",
+      "Romaner"
+    ],
+    "subjects": [
+      "Kloning",
+      "Privatskolor",
+      "Synkronicitet",
+      "Författarskap",
+      "Intellektuellt liv"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:37.998566+00:00"
+  },
+  {
+    "title_id": "9265279",
+    "title": "Paradise burns",
+    "shelves": [],
+    "author": "Pol Guasch",
+    "isbn": "9781913512910",
+    "isbns": [
+      "9781913512910",
+      "1913512916"
+    ],
+    "description": null,
+    "original_title": "Ofert a les mans, el paradís crema",
+    "original_language": "Katalanska",
+    "translators": [
+      "Mara Lethem"
+    ],
+    "page_count": "161 sidor",
+    "genres": [
+      "Dystopier",
+      "Romaner"
+    ],
+    "subjects": [
+      "Homosexuella män",
+      "Manlig vänskap",
+      "Sorg"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:39.748372+00:00",
+    "openlibrary_work_id": "/works/OL45609273W",
+    "first_published_year": 2026
+  },
+  {
+    "title_id": "9358502",
+    "title": "Perspectives",
+    "shelves": [
+      "available-now"
+    ],
+    "author": "Laurent Binet",
+    "isbn": "9781529926972",
+    "isbns": [
+      "9781529926972",
+      "1529926971"
+    ],
+    "description": "Florence, New Year's Day 1557. As dawn breaks, a painter is discovered lying on the floor of a church, stabbed through the heart. Above him, the paintings he laboured over for more than a decade. At his home, a hidden painting scandalously depicting Maria de Medici, daughter of the Duke and Duchess of Florence, as a naked Venus. Who is the murderer? Who is behind the painting[Bokinfo]",
+    "original_title": "Perspective(s)",
+    "original_language": "Franska",
+    "translators": [
+      "Sam Taylor"
+    ],
+    "page_count": "263 sidor",
+    "genres": [
+      "Romaner",
+      "Historiska skildringar",
+      "Thrillers"
+    ],
+    "subjects": [
+      "Cosimo de' Medici  1519-1574",
+      "Italien - Florens",
+      "Katarina av Medici  drottning av Frankrike,  1519-1589",
+      "Konst",
+      "Mord"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018024",
+        "branch": "Lava, Kulturhuset",
+        "slug": "lava",
+        "loan_status": "AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 1,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": "Romaner",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 1,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 1,
+    "total_copies": 1,
+    "available_branches": [
+      "Lava, Kulturhuset"
+    ],
+    "availability_status": "available",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-16T14:18:41.493868+00:00",
+    "openlibrary_work_id": "/works/OL45398465W"
   }
 ]
