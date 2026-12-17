@@ -838022,5 +838022,71 @@
     "availability_checked_at": "2026-12-17T16:31:49.758837+00:00",
     "openlibrary_work_id": "/works/OL42541802W",
     "first_published_year": 2025
+  },
+  {
+    "title_id": "9221845",
+    "title": "Shards of silence",
+    "shelves": [
+      "available-now"
+    ],
+    "author": "Brian Lee Young",
+    "isbn": "9780063229082",
+    "isbns": [
+      "9780063229082",
+      "0063229080"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "329 sidor",
+    "genres": [
+      "Skönlitteratur",
+      "Ungdomsböcker"
+    ],
+    "subjects": [
+      "Navajo (folk)",
+      "Urfolk",
+      "Ungdomar",
+      "Familjen"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018024",
+        "branch": "Lava, Kulturhuset",
+        "slug": "lava",
+        "loan_status": "AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 1,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": "Romaner",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 1,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 1,
+    "total_copies": 1,
+    "available_branches": [
+      "Lava, Kulturhuset"
+    ],
+    "availability_status": "available",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T21:12:01.496299+00:00"
   }
 ]
