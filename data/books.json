@@ -837175,5 +837175,852 @@
     "reservable": true,
     "availability_checked_at": "2026-12-16T14:18:41.493868+00:00",
     "openlibrary_work_id": "/works/OL45398465W"
+  },
+  {
+    "title_id": "9266557",
+    "title": "Tracey Emin",
+    "shelves": [],
+    "author": null,
+    "isbn": "9781917055024",
+    "isbns": [
+      "9781917055024",
+      "1917055021"
+    ],
+    "description": "Broadening Emin's story, this monograph celebrates her raw and confessional approach as she poses profound questions on love, trauma, and autobiography. It also demonstrates her lifelong commitment to painting, showing her recent work as the culmination of the ways she has channelled her life into her art. Published alongside a major retrospective tracing 40 years of her groundbreaking practice, the catalogue reproduces Emin's career-defining sensations alongside works never exhibited before. Through painting, video, textiles, neons, writing, sculpture, and installation, Emin continues to challenge boundaries, using the female body as a powerful tool to explore passion, pain, and healing.--Publisher's description.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "271 sidor",
+    "genres": [
+      "Kataloger"
+    ],
+    "subjects": [
+      "Kvinnliga konstnärer",
+      "Storbritannien",
+      "Tracey Emin  1963-",
+      "Tracey Emin  1963-"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 1,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:27.512425+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9266558",
+    "title": "And I will tell you mine",
+    "shelves": [],
+    "author": "Sophia. Bush",
+    "isbn": "9781250457899",
+    "isbns": [
+      "9781250457899",
+      "1250457890"
+    ],
+    "description": "Actress Sophia Bush shares her story, including her childhood in Los Angeles, her acting career, and her personal life. She discusses how she went from being a journalism student to an actor navigating relationships on- and off-screen, and opens up about marriage, divorce, family, activism, and the effects of living in the spotlight.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "293 sidor",
+    "genres": [
+      "Självbiografier",
+      "Autobiographies",
+      "Memoirs"
+    ],
+    "subjects": [
+      "Kvinnliga skådespelare",
+      "Kvinnliga filmskådespelare",
+      "Actors - United States - Biography",
+      "Motion picture actors and actresses - United States - Biography",
+      "Television actors and actresses - United States - Biography",
+      "Förenta staterna",
+      "Sophia. Bush",
+      "Sophia Bush  1982-"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 2,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:29.304183+00:00"
+  },
+  {
+    "title_id": "9269767",
+    "title": "Top 10 Athens",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241790328",
+    "isbns": [
+      "9780241790328",
+      "0241790328"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "160 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Athens (Greece) - Guidebooks",
+      "Grekland - Athen",
+      "Resehandböcker",
+      "Resor"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:31.119238+00:00",
+    "openlibrary_work_id": "/works/OL45360635W",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269772",
+    "title": "Top 10 Gran Canaria",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241790335",
+    "isbns": [
+      "9780241790335",
+      "0241790336"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "128 sidor",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks"
+    ],
+    "subjects": [
+      "Gran Canaria (Canary Islands) - Guidebooks",
+      "Kanarieöarna",
+      "Resehandböcker",
+      "Resor"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:33.129611+00:00",
+    "openlibrary_work_id": "/works/OL45360637W",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269773",
+    "title": "Top 10 Greek islands",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241783429",
+    "isbns": [
+      "9780241783429",
+      "0241783429"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "192 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Grekland",
+      "Grekland - Grekiska arkipelagen",
+      "Resehandböcker",
+      "Öar"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:34.973037+00:00",
+    "openlibrary_work_id": "/works/OL45343547W",
+    "first_published_year": 2026,
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269776",
+    "title": "Top 10 Edinburgh",
+    "shelves": [],
+    "author": "Robin Gauldie",
+    "isbn": "9780241784709",
+    "isbns": [
+      "9780241784709",
+      "0241784700"
+    ],
+    "description": "\"Make the most of your trip to Edinburgh with this Top 10 guide. Planning is a breeze with our simple lists of ten, covering the very best that Edinburgh has to offer and ensuring that you don't miss a thing.... You'll find: Top 10 lists of Edinburgh's must-sees and must-dos, including exploring Edinburgh Castle, admiring masterpieces at the National and hiking up Arthur's Seat; Edinburgh's most interesting areas, with the best places for sightseeing, food and drink, and shopping; Themed lists, including the best museums and galleries, green spaces, performance venues, nights out and much more; Brand-new itineraries, perfect for a day trip, a weekend or a week.\"",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "160 häftad",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Sevärdheter",
+      "Utflyktsmål",
+      "Historiska minnesmärken",
+      "Resor",
+      "Resehandböcker",
+      "Storbritannien - Edinburgh"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:36.801221+00:00"
+  },
+  {
+    "title_id": "9269777",
+    "title": "Top 10 Valencia",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241783320",
+    "isbns": [
+      "9780241783320",
+      "0241783321"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "144 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Spanien - Valencia"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:38.606187+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269778",
+    "title": "Top 10 Dubrovnik and the Dalmatian coast",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241783634",
+    "isbns": [
+      "9780241783634",
+      "0241783631"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "128 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Kroatien",
+      "Kroatien - Dalmatien"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:40.440385+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269779",
+    "title": "Top 10 Brussels, Bruges, Antwerp & Ghent",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241797969",
+    "isbns": [
+      "9780241797969",
+      "0241797969"
+    ],
+    "description": "\"The world's favourite pocket travel guides. Perfect for a city break or short stay, Top 10 Brussels, Bruges, Antwerp and Ghent is your essential pocket travel guide. Top 10 lists showcase the cities' highlights, so you can spend less time researching and more time exploring. It's compact and easy to carry, too, and filled with expert tips and clear maps to guide you on the go.\"",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "144 sidor",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Belgien - Antwerpen",
+      "Belgien - Brygge",
+      "Belgien - Bryssel",
+      "Belgien - Gent",
+      "Resehandböcker",
+      "Resor",
+      "Sevärdheter",
+      "Utflyktsmål"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:42.276297+00:00",
+    "openlibrary_work_id": "/works/OL45360638W",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269783",
+    "title": "Top 10 Prague",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241798355",
+    "isbns": [
+      "9780241798355",
+      "0241798353"
+    ],
+    "description": "\"Make the most of your trip to Prague with this Top 10 guide. Planning is a breeze with our simple lists of ten, covering the very best that Prague has to offer and ensuring that you don't miss a thing. Best of all, the pocket-friendly format is light and easily portable; the perfect companion while out and about.\"",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "160 sidor",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Resor",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Tjeckien - Prag",
+      "Prague (Czech Republic) - Guidebooks",
+      "Prague (Czech Republic) - Description and travel"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:44.094319+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269789",
+    "title": "Fodor's Hong Kong",
+    "shelves": [],
+    "author": "Piera Chen",
+    "isbn": "9781640978522",
+    "isbns": [
+      "9781640978522",
+      "1640978526"
+    ],
+    "description": "\"Whether you want to stroll through the Mong Kok Markets, indulge in nightlife in Lan Kwai Fong, or visit Taoist and Buddhist temples, the local Fodor’s travel experts in Hong Kong are here to help! Fodor’s Hong Kong guidebook is packed with maps, carefully curated recommendations, and everything else you need to simplify your trip-planning process and make the most of your time. This new edition has been fully-redesigned with an easy-to-read layout, fresh information, and beautiful color photos.\"--",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "272 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resor",
+      "TRAVEL / General",
+      "Kina - Hongkong",
+      "Kina - Macao",
+      "Hong Kong (China) - Guidebooks",
+      "Hong Kong (China) - Description and travel",
+      "Macau (China : Special Administrative Region) - Guidebooks",
+      "Macau (China : Special Administrative Region) - Description and travel"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:46.142171+00:00"
+  },
+  {
+    "title_id": "9269790",
+    "title": "Fodor's Montréal & Québec City",
+    "shelves": [],
+    "author": " Chris Barry (Travel writer)",
+    "isbn": "9781640979017",
+    "isbns": [
+      "9781640979017",
+      "1640979018"
+    ],
+    "description": "\"Whether you want to party at Jazz Fest, explore La Citadelle, or stroll the promenade in front of the Chateau Frontenac, the local Fodor's travel experts in Montreal & Quebec City are here to help! Fodor's Montreal & Quebec City guidebook is packed with maps, carefully curated recommendations, and everything else you need to simplify your trip-planning process and make the most of your time. This new edition has been fully-redesigned with an easy-to-read layout, fresh information, and beautiful color photos\"--",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "304 sidor",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Resor",
+      "Kanada - Quebec (provins)",
+      "Kanada - Quebec",
+      "Kanada - Montreal",
+      "Montréal (Québec) - Guidebooks",
+      "Québec (Québec) - Guidebooks",
+      "Montréal (Québec) - Description and travel",
+      "Québec (Québec) - Description and travel"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:47.925241+00:00"
+  },
+  {
+    "title_id": "9269791",
+    "title": "Fodor's London 2026",
+    "shelves": [],
+    "author": "Nori Jemil",
+    "isbn": "9781640978409",
+    "isbns": [
+      "9781640978409",
+      "1640978402"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "383 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resor",
+      "Storbritannien - London",
+      "Travel"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-17T16:31:49.758837+00:00",
+    "openlibrary_work_id": "/works/OL42541802W",
+    "first_published_year": 2025
   }
 ]

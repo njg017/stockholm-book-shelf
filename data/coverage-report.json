@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T09:50:19.429753+00:00",
-  "discovered": 6197,
-  "imported": 6008,
+  "generated_at": "2026-12-17T16:31:57.473402+00:00",
+  "discovered": 6210,
+  "imported": 6021,
   "pending": 0,
   "failed": 0,
   "skipped": 0,
-  "coverage_percent": 96.95
+  "coverage_percent": 96.96
 }

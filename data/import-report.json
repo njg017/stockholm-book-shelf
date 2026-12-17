@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-17T09:50:19.429778+00:00",
+  "generated_at": "2026-12-17T16:31:57.473431+00:00",
   "dry_run": false,
   "requested_batch": 1000,
   "thumbnail_size": "large",
-  "processed": 0,
-  "imported_count": 0,
+  "processed": 13,
+  "imported_count": 13,
   "duplicate_records_merged": 0,
-  "invalid_records_flagged": 0,
+  "invalid_records_flagged": 8,
   "remaining_failed": 0,
   "remaining_pending": 0,
   "coverage": {
-    "generated_at": "2026-12-17T09:50:19.429753+00:00",
-    "discovered": 6197,
-    "imported": 6008,
+    "generated_at": "2026-12-17T16:31:57.473402+00:00",
+    "discovered": 6210,
+    "imported": 6021,
     "pending": 0,
     "failed": 0,
     "skipped": 0,
-    "coverage_percent": 96.95
+    "coverage_percent": 96.96
   },
   "errors": []
 }
