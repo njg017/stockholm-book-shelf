@@ -838151,5 +838151,978 @@
     "reservation_count": 2,
     "reservable": true,
     "availability_checked_at": "2026-12-18T09:35:35.531872+00:00"
+  },
+  {
+    "title_id": "9269763",
+    "title": "Morocco",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241813324",
+    "isbns": [
+      "9780241813324",
+      "0241813328"
+    ],
+    "description": "Great trips begin with DK travel guidesStrolling around medieval medinas, listening to storytellers and musicians on Marrakech's main square or indulging in some rest and relaxation at Essaouira - Morocco makes for an unforgettable trip. If you want to see the very best of a place (plus a few surprises along the way), DK's Morocco travel guide is the one for you.Every page[Bokinfo]",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "334 sidor",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Resor",
+      "Marocko",
+      "Morocco - Guidebooks",
+      "Morocco - Description and travel"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:37.059077+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269765",
+    "title": "Japan",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241812563",
+    "isbns": [
+      "9780241812563",
+      "0241812569"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "352 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Japan"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:38.823268+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269768",
+    "title": "Northern Spain",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241790144",
+    "isbns": [
+      "9780241790144",
+      "024179014X"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "256 pages",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Resor",
+      "Spanien",
+      "Spain, Northern - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:40.586393+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269770",
+    "title": "Mexico",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241813317",
+    "isbns": [
+      "9780241813317",
+      "024181331X"
+    ],
+    "description": "Great trips begin with DK Travel. Explore mighty Mesoamerican pyramids, relax on Cancun's white-sand beaches or sample mouthwatering street food in Oaxaca - Mexico makes for an unforgettable trip. If you want to see the very best of a place (plus a few surprises along the way), DK's Mexico travel guide is the one for you. Every page is designed to inspire you and make planning easy.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "336 pages",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Resor",
+      "Resehandböcker",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Mexiko",
+      "Mexico - Guidebooks",
+      "Mexico - Description and travel"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:42.318978+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269771",
+    "title": "Turkey",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241798201",
+    "isbns": [
+      "9780241798201",
+      "0241798205"
+    ],
+    "description": "Make your trip to Turkey extraordinary. Strolling the back streets of Istanbul. Lounging on the beaches of Antalya. Epic adventures in the ancient cities of Ephesus and Pamukkale. 'Turkey' offers enough bucket-list experiences to fill a lifetime. Whatever your dream trip involves, this DK travel guide is the perfect companion. With a brand-new design, beautiful new photography and new inspirational content, this fully updated guide brings Turkey to life, transporting you there like no other travel guide does.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "384 sidor",
+    "genres": [
+      "Guideböcker",
+      "travel guidebooks.",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Resor",
+      "Turkey - Guidebooks",
+      "Turkiet"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:44.076531+00:00",
+    "openlibrary_work_id": "/works/OL45360624W",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269774",
+    "title": "Spain",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241784273",
+    "isbns": [
+      "9780241784273",
+      "0241784271"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "608 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Resor",
+      "Spanien"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:45.873768+00:00",
+    "openlibrary_work_id": "/works/OL45343557W",
+    "first_published_year": 2026,
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269781",
+    "title": "Madrid",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241790137",
+    "isbns": [
+      "9780241790137",
+      "0241790131"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "224 pages",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Resor",
+      "Spanien - Madrid",
+      "Madrid (Spain) - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:47.620699+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269782",
+    "title": "China",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241784525",
+    "isbns": [
+      "9780241784525",
+      "0241784522"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "544 sidor",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Kina",
+      "China - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:49.391671+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269785",
+    "title": "Colombia",
+    "shelves": [],
+    "author": "Chris Wallace",
+    "isbn": "9781835292686",
+    "isbns": [
+      "9781835292686",
+      "1835292682"
+    ],
+    "description": "\"This illustrated Colombia guidebook is perfect for travellers planning longer trips. Written by Insight Guides' travel experts, it combines in-depth coverage of history, culture, and must-visit places with the visual appeal of an illustrated magazine. Photos inspire excitement for those planning their journey. They also offer a read for armchair travelers looking for a taste of Colombia from home.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "311 pages",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resor",
+      "Resehandböcker",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Colombia",
+      "Colombia - Guidebooks",
+      "Colombia - Description and travel"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:51.184400+00:00"
+  },
+  {
+    "title_id": "9269786",
+    "title": "Ireland",
+    "shelves": [],
+    "author": "Kate Drynan",
+    "isbn": "9781839054617",
+    "isbns": [
+      "9781839054617",
+      "1839054611"
+    ],
+    "description": "This Insight Guide is a lavishly illustrated inspirational travel guide to Ireland and a beautiful souvenir of your trip. Perfect for travellers looking for a deeper dive into the destination's history and culture, it's ideal to inspire and help you plan your travels. With its great selection of places to see and colourful magazine-style layout, this Ireland guidebook is just the tool you need to accompany you before or during your trip. Whether it's deciding when to go, choosing what to see or creating a travel plan to cover key places like Dublin and Connemara, it will answer all the questions you might have along the way. It will also help guide you when you'll be exploring the Aran Islands or discovering the Glens of Antrim on the ground.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "352 pages",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Resor",
+      "Resehandböcker",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Irland",
+      "Storbritannien",
+      "Ireland - Guidebooks",
+      "Northern Ireland - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:52.965712+00:00"
+  },
+  {
+    "title_id": "9269787",
+    "title": "Peru",
+    "shelves": [],
+    "author": "Allan Kelin",
+    "isbn": "9781839054655",
+    "isbns": [
+      "9781839054655",
+      "1839054654"
+    ],
+    "description": "\"This beautifully illustrated Peru guidebook is perfect for travellers planning longer trips. Written by Insight Guides' travel experts, it combines in-depth coverage of history, culture, and must-visit places with the visual appeal of an illustrated magazine. Stunning photos inspire excitement for those planning their journey. They also offer a captivating read for armchair travelers looking for a taste of Peru from home.\"",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "335 pages",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Resor",
+      "Resehandböcker",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Peru",
+      "Peru - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 1,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:54.694959+00:00"
+  },
+  {
+    "title_id": "9269788",
+    "title": "Sicily",
+    "shelves": [],
+    "author": "Lisa Gerard-Sharp",
+    "isbn": "9781839054631",
+    "isbns": [
+      "9781839054631",
+      "1839054638"
+    ],
+    "description": "\"This beautifully illustrated Sicily guidebook is perfect for travellers planning longer trips. Written by Insight Guides' travel experts, it combines in-depth coverage of history, culture, and must-visit places with the visual appeal of an illustrated magazine. Stunning photos inspire excitement for those planning their journey. They also offer a captivating read for armchair travelers looking for a taste of Sicily from home.\"",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "279 pages",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Resor",
+      "Resehandböcker",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Italien - Sicilien",
+      "Sicily (Italy) - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:56.469732+00:00"
+  },
+  {
+    "title_id": "9269792",
+    "title": "Italy",
+    "shelves": [],
+    "author": null,
+    "isbn": "9781835297759",
+    "isbns": [
+      "9781835297759",
+      "1835297757"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "243 pages",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resor",
+      "Resehandböcker",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Italien"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:49:58.235339+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269796",
+    "title": "Scotland",
+    "shelves": [],
+    "author": "Norm Longley",
+    "isbn": "9781839054600",
+    "isbns": [
+      "9781839054600",
+      "1839054603"
+    ],
+    "description": "This illustrated Scotland guidebook is perfect for travellers planning longer trips. Written by Insight Guides' travel experts, it combines in-depth coverage of history, culture, and must-visit places with the visual appeal of an illustrated magazine. Stunning photos inspire excitement for those planning their journey. They also offer a captivating read for armchair travellers looking for a taste of Scotland from home.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "319 pages",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks"
+    ],
+    "subjects": [
+      "Resor",
+      "Resehandböcker",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Storbritannien - Skottland",
+      "Scotland - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:50:00.102223+00:00"
+  },
+  {
+    "title_id": "9269798",
+    "title": "Japan",
+    "shelves": [],
+    "author": null,
+    "isbn": "9781835296455",
+    "isbns": [
+      "9781835296455",
+      "1835296459"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "245 pages",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resor",
+      "Resehandböcker",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Japan",
+      "Japan - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T13:50:01.853528+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
   }
 ]
