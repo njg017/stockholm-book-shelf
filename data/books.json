@@ -839124,5 +839124,330 @@
     "quality_flags": [
       "missing_author"
     ]
+  },
+  {
+    "title_id": "9269764",
+    "title": "Paris",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241812846",
+    "isbns": [
+      "9780241812846",
+      "0241812844"
+    ],
+    "description": "Great trips begin with DK travel guidesCute cafe terraces, world-class art, walking along the Seine - Paris makes for an unforgettable trip. If you want to see the very best of Paris (plus a few surprises), DK's Paris travel guide is the one for you.Every page is designed to inspire you and make planning easy, with travel ideas, easy-to-follow itineraries and detailed area-[Bokinfo]",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "328 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Frankrike - Paris"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T18:52:42.462985+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269766",
+    "title": "Slovenia",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241721780",
+    "isbns": [
+      "9780241721780",
+      "0241721784"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "240 pages",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Resor",
+      "Slovenien",
+      "Slovenia - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T18:52:44.225205+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269769",
+    "title": "Seville and Andalucía",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241784136",
+    "isbns": [
+      "9780241784136",
+      "0241784131"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "256 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Spanien - Andalusien",
+      "Spanien - Sevilla"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T18:52:45.991858+00:00",
+    "openlibrary_work_id": "/works/OL45988248W",
+    "openlibrary_rating_count": 0,
+    "first_published_year": 2026,
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269775",
+    "title": "Greece",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241784228",
+    "isbns": [
+      "9780241784228",
+      "0241784220"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "272 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Grekland",
+      "Grekland - Athen",
+      "Resehandböcker"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T18:52:47.764158+00:00",
+    "openlibrary_work_id": "/works/OL45343567W",
+    "first_published_year": 2026,
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269780",
+    "title": "Barcelona and Catalonia",
+    "shelves": [],
+    "author": null,
+    "isbn": "9780241784037",
+    "isbns": [
+      "9780241784037",
+      "0241784034"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "224 sidor",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks"
+    ],
+    "subjects": [
+      "Barcelona (Spain) - Guidebooks",
+      "Catalonia (Spain) - Guidebooks",
+      "Resehandböcker",
+      "Spanien - Barcelona",
+      "Spanien - Katalonien"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-18T18:52:49.502519+00:00",
+    "openlibrary_work_id": "/works/OL45345163W",
+    "first_published_year": 2026,
+    "quality_flags": [
+      "missing_author"
+    ]
   }
 ]
