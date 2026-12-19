@@ -839449,5 +839449,70 @@
     "quality_flags": [
       "missing_author"
     ]
+  },
+  {
+    "title_id": "9221843",
+    "title": "Medicine wheels",
+    "shelves": [
+      "available-now"
+    ],
+    "author": "Byron Graves",
+    "isbn": "9780063160422",
+    "isbns": [
+      "9780063160422",
+      "0063160420"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "337 sidor",
+    "genres": [
+      "Ungdomsböcker"
+    ],
+    "subjects": [
+      "Amerikanska urfolk",
+      "Sport",
+      "Relationer",
+      "Skateboard"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018024",
+        "branch": "Lava, Kulturhuset",
+        "slug": "lava",
+        "loan_status": "AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 1,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": "Romaner",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 1,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 1,
+    "total_copies": 1,
+    "available_branches": [
+      "Lava, Kulturhuset"
+    ],
+    "availability_status": "available",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-19T14:07:21.212951+00:00"
   }
 ]
