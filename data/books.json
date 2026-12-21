@@ -839514,5 +839514,151 @@
     "reservation_count": 0,
     "reservable": true,
     "availability_checked_at": "2026-12-19T14:07:21.212951+00:00"
+  },
+  {
+    "title_id": "9221781",
+    "title": "The neverending winter",
+    "shelves": [
+      "available-now"
+    ],
+    "author": "Mei Hachimoku",
+    "isbn": "9798898632533",
+    "isbns": [
+      "9798898632533"
+    ],
+    "description": null,
+    "original_title": "Owaranai fuyu, kowareta yume no kuni",
+    "original_language": "Japanska",
+    "translators": [
+      "Evan Ward"
+    ],
+    "page_count": "417 sidor",
+    "genres": [
+      "Skönlitteratur",
+      "Barn- och ungdomslitteratur",
+      "Fantasy",
+      "Thrillers"
+    ],
+    "subjects": [
+      "Mord",
+      "Tidsresor",
+      "Mysterier",
+      "Tivoli",
+      "Fastna",
+      "Ungdomar"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018024",
+        "branch": "Lava, Kulturhuset",
+        "slug": "lava",
+        "loan_status": "AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 1,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": "Light novels",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 1,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 1,
+    "total_copies": 1,
+    "available_branches": [
+      "Lava, Kulturhuset"
+    ],
+    "availability_status": "available",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-21T16:54:54.918880+00:00"
+  },
+  {
+    "title_id": "9221785",
+    "title": "Three hundred years of longing 4",
+    "shelves": [
+      "available-now"
+    ],
+    "author": "Su Li Mu",
+    "isbn": "9798895614150",
+    "isbns": [
+      "9798895614150"
+    ],
+    "description": null,
+    "original_title": "Bu jian shang xian san bai nian",
+    "original_language": "Kinesiska",
+    "translators": [
+      "Foxghost"
+    ],
+    "page_count": "435 sidor",
+    "genres": [
+      "Historiska skildringar",
+      "Romaner"
+    ],
+    "subjects": [
+      "Queer",
+      "Hbtqi-personer",
+      "Samkönade relationer",
+      "Homosexuella",
+      "Homosexuella män",
+      "Fantasi",
+      "Kärlek",
+      "Demoner",
+      "Odödlighet",
+      "Mysterier",
+      "Ont och gott",
+      "Kina"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018024",
+        "branch": "Lava, Kulturhuset",
+        "slug": "lava",
+        "loan_status": "AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 1,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": "Light novels",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 1,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 1,
+    "total_copies": 1,
+    "available_branches": [
+      "Lava, Kulturhuset"
+    ],
+    "availability_status": "available",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-21T16:54:56.717417+00:00"
   }
 ]
