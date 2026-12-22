@@ -839660,5 +839660,78 @@
     "reservation_count": 0,
     "reservable": true,
     "availability_checked_at": "2026-12-21T16:54:56.717417+00:00"
+  },
+  {
+    "title_id": "9050524",
+    "title": "The white cat's divine scratching post 2",
+    "shelves": [
+      "available-now"
+    ],
+    "author": "Ye Qian He Lv",
+    "isbn": "9798895611197",
+    "isbns": [
+      "9798895611197"
+    ],
+    "description": null,
+    "original_title": "神木挠不尽",
+    "original_language": "Kinesiska",
+    "translators": [
+      "raccoon"
+    ],
+    "page_count": "398 sidor",
+    "genres": [
+      "Historiska skildringar",
+      "Fantasy",
+      "Serieromaner"
+    ],
+    "subjects": [
+      "Reinkarnation",
+      "Demoner",
+      "Katter",
+      "Träd",
+      "Magi",
+      "Hbtqi-personer",
+      "Homosexuella män",
+      "Queer",
+      "Kina"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018024",
+        "branch": "Lava, Kulturhuset",
+        "slug": "lava",
+        "loan_status": "AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 1,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": "Light novels",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 1,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 1,
+    "total_copies": 1,
+    "available_branches": [
+      "Lava, Kulturhuset"
+    ],
+    "availability_status": "available",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-22T14:59:23.079804+00:00"
   }
 ]
