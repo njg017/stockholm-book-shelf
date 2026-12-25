@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:25:54.952876+00:00",
+  "generated_at": "2026-12-25T10:35:01.989526+00:00",
   "dry_run": false,
   "priority_languages": [
     "Engelska",
@@ -7,21 +7,341 @@
   ],
   "page_size": 500,
   "fetches": 10,
-  "records_seen": 1078,
-  "titles_queued_for_import": 0,
-  "already_imported_titles_reconciled": 1078,
+  "records_seen": 929,
+  "titles_queued_for_import": 909,
+  "already_imported_titles_reconciled": 20,
   "cursor": {
     "phases": {},
-    "queue_length": 49
+    "queue_length": 14
   },
   "coverage": {
-    "generated_at": "2026-12-25T10:25:54.952856+00:00",
-    "discovered": 1078,
-    "imported": 1078,
-    "pending": 0,
+    "generated_at": "2026-12-25T10:35:01.989510+00:00",
+    "discovered": 929,
+    "imported": 20,
+    "pending": 909,
     "failed": 0,
     "skipped": 0,
-    "coverage_percent": 100.0
+    "coverage_percent": 2.15
   },
-  "errors": []
+  "errors": [
+    {
+      "partition": {
+        "kind": "years",
+        "language": "Engelska",
+        "from": 1900,
+        "to": 2026
+      },
+      "error": "502 Server Error: Bad Gateway for url: https://biblioteket.stockholm.se/graphql"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Tranströmerbiblioteket"
+      },
+      "error": "branch slice too large: 2455 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Östermalms bibliotek"
+      },
+      "error": "branch slice too large: 1997 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Kista bibliotek"
+      },
+      "error": "branch slice too large: 1939 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Vällingby bibliotek"
+      },
+      "error": "branch slice too large: 1904 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Farsta bibliotek"
+      },
+      "error": "branch slice too large: 1900 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Högdalens bibliotek"
+      },
+      "error": "branch slice too large: 1791 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Stadsbiblioteket Spelbomskan"
+      },
+      "error": "branch slice too large: 1786 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Hornstulls bibliotek"
+      },
+      "error": "branch slice too large: 1767 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Skärholmens bibliotek"
+      },
+      "error": "branch slice too large: 1750 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Kungsholmens bibliotek Internationella biblioteket"
+      },
+      "error": "branch slice too large: 1711 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Bokhotellet, Frihamnen"
+      },
+      "error": "branch slice too large: 1584 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Tensta bibliotek"
+      },
+      "error": "branch slice too large: 1054 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Alviks bibliotek"
+      },
+      "error": "branch slice too large: 1046 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Brommaplans bibliotek"
+      },
+      "error": "branch slice too large: 1045 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Fruängens bibliotek"
+      },
+      "error": "branch slice too large: 1041 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Bagarmossens bibliotek"
+      },
+      "error": "branch slice too large: 1027 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Årsta bibliotek"
+      },
+      "error": "branch slice too large: 1013 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Enskede bibliotek"
+      },
+      "error": "branch slice too large: 1013 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Älvsjö bibliotek"
+      },
+      "error": "branch slice too large: 971 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Luma bibliotek"
+      },
+      "error": "branch slice too large: 964 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Blackebergs bibliotek"
+      },
+      "error": "branch slice too large: 956 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Aspuddens bibliotek"
+      },
+      "error": "branch slice too large: 935 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Rinkeby bibliotek"
+      },
+      "error": "branch slice too large: 923 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Hässelby gårds bibliotek"
+      },
+      "error": "branch slice too large: 909 records"
+    },
+    {
+      "partition": {
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Gröndals bibliotek"
+      },
+      "error": "branch slice too large: 904 records"
+    },
+    {
+      "partition": {
+        "kind": "branch_year",
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Björkhagens bibliotek",
+        "total": 898
+      },
+      "error": "[{\"message\": \"Cannot destructure property 'mediaCount' of 'undefined' as it is undefined.\", \"locations\": [{\"line\": 2, \"column\": 3}], \"path\": [\"searchWithFilter\"], \"extensions\": {\"code\": \"INTERNAL_SERVER_ERROR\"}}]"
+    },
+    {
+      "partition": {
+        "kind": "branch_year",
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Hässelby villastads bibliotek",
+        "total": 897
+      },
+      "error": "[{\"message\": \"Cannot destructure property 'mediaCount' of 'undefined' as it is undefined.\", \"locations\": [{\"line\": 2, \"column\": 3}], \"path\": [\"searchWithFilter\"], \"extensions\": {\"code\": \"INTERNAL_SERVER_ERROR\"}}]"
+    },
+    {
+      "partition": {
+        "kind": "branch_year",
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Telefonplans bibliotek",
+        "total": 856
+      },
+      "error": "[{\"message\": \"Cannot destructure property 'mediaCount' of 'undefined' as it is undefined.\", \"locations\": [{\"line\": 2, \"column\": 3}], \"path\": [\"searchWithFilter\"], \"extensions\": {\"code\": \"INTERNAL_SERVER_ERROR\"}}]"
+    },
+    {
+      "partition": {
+        "kind": "branch_year",
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Gubbängens bibliotek",
+        "total": 854
+      },
+      "error": "[{\"message\": \"Cannot destructure property 'mediaCount' of 'undefined' as it is undefined.\", \"locations\": [{\"line\": 2, \"column\": 3}], \"path\": [\"searchWithFilter\"], \"extensions\": {\"code\": \"INTERNAL_SERVER_ERROR\"}}]"
+    },
+    {
+      "partition": {
+        "kind": "branch_year",
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Hagsätra bibliotek",
+        "total": 834
+      },
+      "error": "[{\"message\": \"Cannot destructure property 'mediaCount' of 'undefined' as it is undefined.\", \"locations\": [{\"line\": 2, \"column\": 3}], \"path\": [\"searchWithFilter\"], \"extensions\": {\"code\": \"INTERNAL_SERVER_ERROR\"}}]"
+    },
+    {
+      "partition": {
+        "kind": "branch_year",
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Norra Djurgårdsstadens bibliotek",
+        "total": 827
+      },
+      "error": "[{\"message\": \"Cannot destructure property 'mediaCount' of 'undefined' as it is undefined.\", \"locations\": [{\"line\": 2, \"column\": 3}], \"path\": [\"searchWithFilter\"], \"extensions\": {\"code\": \"INTERNAL_SERVER_ERROR\"}}]"
+    },
+    {
+      "partition": {
+        "kind": "branch_year",
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Spånga bibliotek",
+        "total": 788
+      },
+      "error": "[{\"message\": \"Cannot destructure property 'mediaCount' of 'undefined' as it is undefined.\", \"locations\": [{\"line\": 2, \"column\": 3}], \"path\": [\"searchWithFilter\"], \"extensions\": {\"code\": \"INTERNAL_SERVER_ERROR\"}}]"
+    },
+    {
+      "partition": {
+        "kind": "branch_year",
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Bredängs bibliotek",
+        "total": 786
+      },
+      "error": "[{\"message\": \"Cannot destructure property 'mediaCount' of 'undefined' as it is undefined.\", \"locations\": [{\"line\": 2, \"column\": 3}], \"path\": [\"searchWithFilter\"], \"extensions\": {\"code\": \"INTERNAL_SERVER_ERROR\"}}]"
+    },
+    {
+      "partition": {
+        "kind": "branch_year",
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Östberga bibliotek",
+        "total": 744
+      },
+      "error": "[{\"message\": \"Cannot destructure property 'mediaCount' of 'undefined' as it is undefined.\", \"locations\": [{\"line\": 2, \"column\": 3}], \"path\": [\"searchWithFilter\"], \"extensions\": {\"code\": \"INTERNAL_SERVER_ERROR\"}}]"
+    },
+    {
+      "partition": {
+        "kind": "branch_year",
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Husby bibliotek",
+        "total": 734
+      },
+      "error": "[{\"message\": \"Cannot destructure property 'mediaCount' of 'undefined' as it is undefined.\", \"locations\": [{\"line\": 2, \"column\": 3}], \"path\": [\"searchWithFilter\"], \"extensions\": {\"code\": \"INTERNAL_SERVER_ERROR\"}}]"
+    },
+    {
+      "partition": {
+        "kind": "branch_year",
+        "language": "Svenska",
+        "year": 2026,
+        "branch": "Sköndals bibliotek",
+        "total": 717
+      },
+      "error": "[{\"message\": \"Cannot destructure property 'mediaCount' of 'undefined' as it is undefined.\", \"locations\": [{\"line\": 2, \"column\": 3}], \"path\": [\"searchWithFilter\"], \"extensions\": {\"code\": \"INTERNAL_SERVER_ERROR\"}}]"
+    }
+  ]
 }
