@@ -924145,5 +924145,579 @@
     "reservation_count": 0,
     "reservable": true,
     "availability_checked_at": "2026-12-25T10:38:26.029041+00:00"
+  },
+  {
+    "title_id": "9269793",
+    "title": "Brazil",
+    "shelves": [],
+    "author": null,
+    "isbn": "9781835295274",
+    "isbns": [
+      "9781835295274",
+      "1835295274"
+    ],
+    "description": "\"Ideal for independent travelers, this guidebook to Brazil, written by Brazil experts, goes beyond the basics. It blends must-see sights with hidden gems and offers unmatched practical guidance for seamless planning and on-the-go exploration. Packed with in-depth advice often missing from other guides, it helps you navigate with ease. From using public transport to discovering the best dining, accommodations, and local experiences, this guide covers it all. Every detail you need for a smooth and enriching journey. Coverage includes: Rio de Janeiro, Minas Gerais and Espírito Santo, Bahia, The Northeast, The Amazon, Brasília, Planalto Central, Mato Grosso, Mato Grosso do Sul, São Paulo Travel smart and experience Brazil with confidence.\"",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "600 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Resor",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Brasilien",
+      "Brazil - Guidebooks",
+      "Brazil - Description and travel"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-28T11:29:17.137848+00:00",
+    "quality_flags": [
+      "missing_author"
+    ]
+  },
+  {
+    "title_id": "9269794",
+    "title": "The Netherlands",
+    "shelves": [],
+    "author": "Gavin Haines",
+    "isbn": "9781835295120",
+    "isbns": [
+      "9781835295120",
+      "1835295126"
+    ],
+    "description": "Ideal for independent travellers, this guidebook to the Netherlands blends must-see sights with hidden gems and offers unmatched practical guidance for seamless planning and on-the-go exploration. From using public transport to discovering the best dining, accommodations, and local experiences, this guide covers it all. Every detail you need for a smooth and enriching journey.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "335 pages",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Resor",
+      "Resehandböcker",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Nederländerna",
+      "Netherlands - Description and travel",
+      "Netherlands - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-28T11:29:18.911029+00:00"
+  },
+  {
+    "title_id": "9269795",
+    "title": "New York City",
+    "shelves": [],
+    "author": "Nathalie Alonso",
+    "isbn": "9781835295618",
+    "isbns": [
+      "9781835295618",
+      "1835295614"
+    ],
+    "description": "Expertly curated and locally informed, this is a comprehensive travel guide designed for independent travellers exploring New York City's neighbourhoods, museums, parks, restaurants and nightlife - from Manhattan and Brooklyn to Queens, the Bronx and Staten Island. It brings together everything you need in one place - from must-see sights and hidden gems to ready-made itineraries, in-depth sightseeing coverage, full-colour maps, transport advice, and handy phrasebook.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "392 sidor",
+    "genres": [
+      "Ej skönlitteratur"
+    ],
+    "subjects": [
+      "Resor",
+      "Resehandböcker",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Förenta staterna - New York",
+      "New York (N.Y.) - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-28T11:29:20.656650+00:00"
+  },
+  {
+    "title_id": "9269797",
+    "title": "Pocket Orkney",
+    "shelves": [],
+    "author": "Owen Morton",
+    "isbn": "9781835295458",
+    "isbns": [
+      "9781835295458",
+      "1835295452"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "136 pages",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks"
+    ],
+    "subjects": [
+      "Resor",
+      "Resehandböcker",
+      "Utflyktsmål",
+      "Sevärdheter",
+      "Storbritannien - Orkneyöarna",
+      "Orkney (Scotland) - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-28T11:29:22.433746+00:00"
+  },
+  {
+    "title_id": "9269799",
+    "title": "Montenegro",
+    "shelves": [],
+    "author": "Peter Dragicevich",
+    "isbn": "9781838698348",
+    "isbns": [
+      "9781838698348",
+      "1838698345"
+    ],
+    "description": "Discover Montenegro's most popular experiences - from watching the sun set over the impressive Old Town of Ulcinj from the Liberty Monument above the beach, to tucking into the nation's best prosciutto in the village of Njeguši, and catching a water taxi from Canj on the Bar Riviera to get to the pretty pink sands of Queen's Beach.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "208 sidor",
+    "genres": [
+      "Guideböcker"
+    ],
+    "subjects": [
+      "Resor",
+      "Montenegro",
+      "Montenegro - Description and travel",
+      "Montenegro - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-28T11:29:24.268705+00:00"
+  },
+  {
+    "title_id": "9269800",
+    "title": "Austria",
+    "shelves": [],
+    "author": "Rudolf Abraham",
+    "isbn": "9781838696740",
+    "isbns": [
+      "9781838696740",
+      "1838696741"
+    ],
+    "description": "Lonely Planet's local travel experts reveal all you need to know to plan the trip of a lifetime in this latest edition of our guide to Austria. Discover Austria's most popular experiences and best kept secrets from taking a twilight tram spin around Vienna's monumental Ringstrasse, to delving into 900 years of rip-roaring history at Festung Hohensalzburg, and diving into Carinthia's highest swimmable glacial lake - the 930m-high Weissensee.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "432 pages",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Austria - Description and travel",
+      "Austria - Guidebooks",
+      "Resehandböcker",
+      "Resor",
+      "Österrike"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-28T11:29:26.012779+00:00",
+    "openlibrary_work_id": "/works/OL45346774W",
+    "first_published_year": 2026
+  },
+  {
+    "title_id": "9269802",
+    "title": "Berlin",
+    "shelves": [],
+    "author": "Andrea Schulte-Peevers",
+    "isbn": "9781838693473",
+    "isbns": [
+      "9781838693473",
+      "1838693475"
+    ],
+    "description": "Lonely Planet's local travel experts reveal all you need to know to plan the trip of a lifetime in this guide to Berlin. Discover Berlin's most popular experiences and best kept secrets from exploring the maze of the Holocaust Memorial, to strolling down to the Scheunenviertel and exploring the narrow warren of this historic Jewish quarter, and letting the sights pass by on the deck of a river cruise on a spin around Museumsinsel.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "328 sidor",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Berlin (Germany) - Guidebooks",
+      "Resehandböcker",
+      "Resor",
+      "Tyskland - Berlin"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-28T11:29:27.775340+00:00",
+    "openlibrary_work_id": "/works/OL42548234W",
+    "first_published_year": 2023
+  },
+  {
+    "title_id": "9269805",
+    "title": "Central Europe",
+    "shelves": [],
+    "author": "Mark Baker",
+    "isbn": "9781743213964",
+    "isbns": [
+      "9781743213964",
+      "1743213964"
+    ],
+    "description": "Lonely Planet's local travel experts reveal all you need to know to plan the trip of a lifetime in this latest edition of our guide to Central Europe. Discover Central Europe's most popular experiences and best kept secrets from hiking through vineyards, to visiting beautiful turreted castles, and exploring charming small towns.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "336 pages",
+    "genres": [
+      "Guideböcker",
+      "Guidebooks."
+    ],
+    "subjects": [
+      "Resehandböcker",
+      "Resor",
+      "Centraleuropa",
+      "Europa",
+      "Europe, Central - Description and travel",
+      "Europe, Central - Guidebooks"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": "Facklitteratur",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-28T11:29:29.558208+00:00"
+  },
+  {
+    "title_id": "9272697",
+    "title": "Hotel & farm",
+    "shelves": [],
+    "author": "Ben Katchor",
+    "isbn": "9780307906915",
+    "isbns": [
+      "9780307906915",
+      "0307906914"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "181 sidor",
+    "genres": [
+      "Serieromaner",
+      "Tecknade serier"
+    ],
+    "subjects": [
+      "Hotell",
+      "Jordbruk",
+      "Förenta staterna"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-28T11:29:31.309170+00:00"
   }
 ]
