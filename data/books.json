@@ -924936,5 +924936,251 @@
     "availability_checked_at": "2026-12-29T17:57:56.488096+00:00",
     "openlibrary_work_id": "/works/OL45148209W",
     "first_published_year": 2026
+  },
+  {
+    "title_id": "9259113",
+    "title": "Good morning, good night, and see you tomorrow. 1",
+    "shelves": [
+      "available-now"
+    ],
+    "author": "Moka Onmae",
+    "isbn": "9798898636852",
+    "isbns": [
+      "9798898636852"
+    ],
+    "description": null,
+    "original_title": "Ohayo, oyasumi, mata ashita",
+    "original_language": "Japanska",
+    "translators": [
+      "Jan Cash"
+    ],
+    "page_count": "179 sidor",
+    "genres": [
+      "Skönlitteratur",
+      "Manga",
+      "Tecknade serier",
+      "Bildromaner",
+      "Unga vuxna",
+      "Ungdomsböcker"
+    ],
+    "subjects": [
+      "Cancer - behandling",
+      "Cancer",
+      "Sjuk",
+      "Vänskap",
+      "Japan"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018024",
+        "branch": "Lava, Kulturhuset",
+        "slug": "lava",
+        "loan_status": "AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 1,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": null,
+            "section": null,
+            "location": "Manga",
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 1,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 1,
+    "total_copies": 1,
+    "available_branches": [
+      "Lava, Kulturhuset"
+    ],
+    "availability_status": "available",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-30T14:19:53.070839+00:00"
+  },
+  {
+    "title_id": "9368173",
+    "title": "I'll believe in anything",
+    "shelves": [],
+    "author": "Jacob Tierney",
+    "isbn": "9781398730847",
+    "isbns": [
+      "9781398730847",
+      "139873084X"
+    ],
+    "description": "\"Based on Rachel Reid's blockbuster Game Changers book series, Heated Rivalry premiered on Crave and HBO in late 2025 and immediately took the world by storm. I'll Believe in Anything takes readers behind the curtain, showing how Tierney, his producing partner Brendan Brady, and the entire Accent Aigu team drew on a deep reverence for Reid's work, impeccable casting, clever sets and costume design, and thoughtful sex scene choreography to both rewrite the playbook for adapting romance novels to the screen and obliterate the long-held misconception that queer love stories have limited appeal. I'll Believe in Anything answers all the questions fans of this groundbreaking series have been asking. How did Tierney interweave Ilya and Shane's rivalry with Scott and Kip's love story to create the ultimate television moment? Where did the idea for that incredible Canadian Olympic fleece originate? And what does it look like for a full team, led by Tierney and Brady, to plan, choreograph, and film some of the best sex scenes in television history? Featuring annotations on scene directions, intimacy choreography, costume insights, and more, alongside Tierney's never-before-seen scripts, this book gives fans a brand-new way to come to the cottage!\"--Publisher's description.",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "368 sidor",
+    "genres": [
+      "Facklitteratur",
+      "Manuskript",
+      "Television programs."
+    ],
+    "subjects": [
+      "Heated rivalry (Television program)"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-30T14:19:54.892698+00:00",
+    "openlibrary_work_id": "/works/OL45345279W"
+  },
+  {
+    "title_id": "9368177",
+    "title": "The story of birds",
+    "shelves": [],
+    "author": "Steve Brusatte",
+    "isbn": "9781035032525",
+    "isbns": [
+      "9781035032525",
+      "103503252X"
+    ],
+    "description": "The first popular science book on the evolution of birds, from beloved bestselling paleontologist Steve Brusatte[Bokinfo]",
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": "viii, 437 sidor",
+    "genres": [
+      "Facklitteratur"
+    ],
+    "subjects": [
+      "Evolution (biologi)",
+      "Fåglar"
+    ],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-30T14:19:56.676955+00:00"
+  },
+  {
+    "title_id": "9368180",
+    "title": "Aphrodite",
+    "shelves": [],
+    "author": "Isabel Allende",
+    "isbn": "9781526693341",
+    "isbns": [
+      "9781526693341",
+      "1526693348"
+    ],
+    "description": null,
+    "original_title": null,
+    "original_language": null,
+    "translators": null,
+    "page_count": null,
+    "genres": [],
+    "subjects": [],
+    "holdings": [
+      {
+        "branch_id": "CSE-7018007",
+        "branch": "Bokhotellet, Frihamnen",
+        "slug": "bokhotellet-frihamnen",
+        "loan_status": "NOT_AVAILABLE_FOR_LOAN",
+        "total_copies": 1,
+        "available_copies": 0,
+        "reservable": true,
+        "reference_only": false,
+        "locations": [
+          {
+            "department": "Vuxen",
+            "section": null,
+            "location": null,
+            "sublocation": null,
+            "firstLoanDueDate": null,
+            "shelfMark": null,
+            "periodical": null,
+            "loanStatus": "NOT_AVAILABLE_FOR_LOAN",
+            "nofTotal": 1,
+            "nofOrdered": 0,
+            "nofReference": 0,
+            "nofAvailableForLoan": 0,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "available_copies": 0,
+    "total_copies": 1,
+    "available_branches": [],
+    "availability_status": "unavailable",
+    "reservation_count": 0,
+    "reservable": true,
+    "availability_checked_at": "2026-12-30T14:19:58.492268+00:00"
   }
 ]
